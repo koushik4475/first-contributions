@@ -88,7 +88,10 @@
 <kbd>[<img title="Tounsi" alt="Tounsi" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/tn.svg" width="22">](docs/translations/README.tn.md)</kbd>
 <kbd>[<img title="Lingala" alt="Lingala" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/cd.svg" width="22">](docs/translations/README.ln.md)</kbd>
 
-# First Contributions
+# First Contributions | Beginner-Friendly Guide to Your First GitHub Pull Request
+
+First Contributions is a beginner-friendly open-source contribution guide that walks new contributors through forking a repository, cloning it, creating a Git branch, making a commit, pushing changes, and opening a pull request. It is designed for people learning Git, GitHub, and the open-source contribution workflow for the first time.
+
 
 This project aims to simplify and guide the way beginners make their first contribution. If you are looking to make your first contribution, follow the steps below.
 
